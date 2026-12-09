@@ -851,7 +851,7 @@
     "category_slugs": "culture",
     "google_category": "Cultural center",
     "rating": 4.4,
-    "review_count": 3513,
+    "review_count": 3616,
     "latitude": 24.8530063,
     "longitude": 67.0208892,
     "area": "Saddar",
@@ -860,14 +860,14 @@
     "price_level": null,
     "website": "https://www.acpkhi.com/",
     "phone": "+92 21 111 227 544",
-    "hours": "{\"Friday\":[\"10 AM–12 AM\"],\"Monday\":[\"10 AM–12 AM\"],\"Saturday\":[\"10 AM–12 AM\"],\"Sunday\":[\"10 AM–12 AM\"],\"Thursday\":[\"10 AM–12 AM\"],\"Tuesday\":[\"10 AM–12 AM\"],\"Wednesday\":[\"10 AM–12 AM\"]}",
+    "hours": "{\"Friday\":[\"10 AM–12 AM\"],\"Monday\":[\"10 AM–12 AM\"],\"Saturday\":[\"10 AM–12 AM\"],\"Sunday\":[\"10 AM–12 AM\"],\"Thursday\":[\"10 AM–12 AM\"],\"Tuesday\":[\"10 AM–12 AM\"],\"Wednesday\":[\"10 AM–2 PM\"]}",
     "photo_url": "/venues/ChIJd9oSbQs-sz4R7Fw1utnez60.jpg",
     "photos": "[]",
     "google_url": "https://www.google.com/maps/place/Arts+Council+of+Pakistan,+Karachi+%28ACPKHI%29/data=!4m7!3m6!1s0x3eb33e0b6d12da77:0xadcfded9ba355cec!8m2!3d24.8530063!4d67.0208892!16s%2Fg%2F1td9c73j!19sChIJd9oSbQs-sz4R7Fw1utnez60?authuser=0&hl=en&rclk=1",
     "status": null,
     "is_open": 1,
     "source_query": "art_cafe_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJfXXqm84_sz4RBpMET5GljFc",
@@ -1887,7 +1887,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "paint_cafe_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJWUxCOys9sz4RhTxEARU5Dsg",
@@ -2741,7 +2741,7 @@
     "category_slugs": "culture",
     "google_category": "Historical landmark",
     "rating": 4.5,
-    "review_count": 1292,
+    "review_count": 1326,
     "latitude": 24.8208807,
     "longitude": 67.03410199999999,
     "area": "Block 5 Clifton",
@@ -2757,7 +2757,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "historical_place_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJPSp0QrtBsz4RtUsoyWTCs-Y",
@@ -4767,7 +4767,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "futsal_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJFydBA8s4sz4RC_V0Du4Ck-M",
@@ -7707,7 +7707,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "futsal_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJwXdpc14-sz4ROh2Jpsg27XA",
@@ -9551,7 +9551,7 @@
     "category_slugs": "sports-active",
     "google_category": "Club",
     "rating": 4.4,
-    "review_count": 359,
+    "review_count": 360,
     "latitude": 24.923481199999998,
     "longitude": 67.03579909999999,
     "area": "Block-B Block B North Nazimabad Town",
@@ -9567,7 +9567,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "swimming_pool_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJn4INsds-sz4R4HSzMNsq34k",
@@ -11981,7 +11981,7 @@
     "category_slugs": "sports-active",
     "google_category": "Sports club",
     "rating": 4.5,
-    "review_count": 132,
+    "review_count": 138,
     "latitude": 24.8641185,
     "longitude": 67.0721283,
     "area": "Shahrah-e-Faisal Block 6 P.E.C.H.S.",
@@ -11997,7 +11997,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "indoor_cricket_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJ7e2jKgA_sz4R2UNLThOUdqU",
@@ -12821,7 +12821,7 @@
     "category_slugs": "sports-active",
     "google_category": "Sports club",
     "rating": 4.9,
-    "review_count": 16,
+    "review_count": 15,
     "latitude": 24.9324667,
     "longitude": 67.18199899999999,
     "area": "Malir Cantonment",
@@ -12837,7 +12837,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_karachi",
-    "last_verified": "2026-11-08T05:13:20+05:00"
+    "last_verified": "2026-12-09T10:21:44+05:00"
   },
   {
     "venue_id": "ChIJd0OQyja1TDkRgQIDyvP4wsg",

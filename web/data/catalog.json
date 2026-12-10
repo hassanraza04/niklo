@@ -881,7 +881,7 @@
     "category_slugs": "sports-active",
     "google_category": "Cricket ground",
     "rating": 3.9,
-    "review_count": 408,
+    "review_count": 407,
     "latitude": 24.898095599999998,
     "longitude": 67.01473469999999,
     "area": "Pak Colony Sindh Industrial Trading Estate",
@@ -897,7 +897,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "cricket_nets_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJ-bfUyh44sz4R17txWQo4gBE",
@@ -1991,7 +1991,7 @@
     "category_slugs": "sports-active",
     "google_category": "Sports club",
     "rating": 4.4,
-    "review_count": 126,
+    "review_count": 129,
     "latitude": 24.8631054,
     "longitude": 67.0660207,
     "area": "Block-6 Block 6 P.E.C.H.S.",
@@ -2007,7 +2007,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "padel_dha_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJyQ9Oxxs_sz4RZUFm-e5Hpr4",
@@ -2171,7 +2171,7 @@
     "category_slugs": "sports-active",
     "google_category": "Indoor playground",
     "rating": 4.3,
-    "review_count": 57,
+    "review_count": 61,
     "latitude": 24.9232502,
     "longitude": 67.0286704,
     "area": "Block 5-C Block 5 C Block 5 Nazimabad",
@@ -2179,7 +2179,7 @@
     "city": "Karachi",
     "price_level": null,
     "website": null,
-    "phone": "+92 333 3666798",
+    "phone": "+92 332 3419539",
     "hours": "{\"Friday\":[\"Open 24 hours\"],\"Monday\":[\"Open 24 hours\"],\"Saturday\":[\"Open 24 hours\"],\"Sunday\":[\"Open 24 hours\"],\"Thursday\":[\"Open 24 hours\"],\"Tuesday\":[\"Open 24 hours\"],\"Wednesday\":[\"Open 24 hours\"]}",
     "photo_url": "/venues/ChIJfQ0JNL4_sz4RtDM7INdUZhA.jpg",
     "photos": "[]",
@@ -2187,7 +2187,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_north_nazimabad_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJwzGIcfIXsz4RIZdqq1g3po8",
@@ -4991,7 +4991,7 @@
     "category_slugs": "sports-active",
     "google_category": "Futsal court",
     "rating": 4.4,
-    "review_count": 47,
+    "review_count": 50,
     "latitude": 24.9311875,
     "longitude": 67.0695625,
     "area": "Federal B Area Naseerabad Block 14 Gulberg Town",
@@ -4999,7 +4999,7 @@
     "city": "Karachi",
     "price_level": null,
     "website": null,
-    "phone": "+92 339 4120006",
+    "phone": "+92 335 2361184",
     "hours": "{\"Friday\":[\"3 PM–12 AM\"],\"Monday\":[\"3 PM–3 AM\"],\"Saturday\":[\"Open 24 hours\"],\"Sunday\":[\"Open 24 hours\"],\"Thursday\":[\"3 PM–3 AM\"],\"Tuesday\":[\"3 PM–3 AM\"],\"Wednesday\":[\"3 PM–3 AM\"]}",
     "photo_url": "/venues/ChIJffhTUpo_sz4Rwslc5eImcoI.jpg",
     "photos": "[]",
@@ -5007,7 +5007,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "indoor_cricket_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJg-DG3Gc_sz4RkT1uYyNvYak",
@@ -5037,7 +5037,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "hiking_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJxV3JCKQ9sz4RxuBe_10pV_E",
@@ -5171,7 +5171,7 @@
     "category_slugs": "culture",
     "google_category": "Heritage building",
     "rating": 4.4,
-    "review_count": 105,
+    "review_count": 107,
     "latitude": 24.848654,
     "longitude": 67.0211264,
     "area": "Civil Lines",
@@ -5187,7 +5187,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "heritage_site_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJqW2znsg_sz4RTJ3GuuQp5Lc",
@@ -7391,7 +7391,7 @@
     "category_slugs": "sports-active",
     "google_category": "Soccer field",
     "rating": 4.3,
-    "review_count": 70,
+    "review_count": 71,
     "latitude": 24.8676681,
     "longitude": 66.99984359999999,
     "area": "Rexer Lanes Chakiwara",
@@ -7407,7 +7407,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "futsal_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJIzK8Sbs_sz4REbFYxRt5zPk",
@@ -9357,7 +9357,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "padel_dha_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJ4-vg9So7sz4RJEmqiWp5miY",
@@ -9911,7 +9911,7 @@
     "category_slugs": "sports-active",
     "google_category": "Futsal court",
     "rating": 4.1,
-    "review_count": 154,
+    "review_count": 156,
     "latitude": 24.915745899999997,
     "longitude": 67.0988383,
     "area": "Block 10 Gulshan-e-Iqbal",
@@ -9927,7 +9927,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_gulshan_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJTZ6rQ9M_sz4RvvRh1l5JD8M",
@@ -9987,7 +9987,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "snooker_club_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJRcbwLxc_sz4RpOpbEmsYuk8",
@@ -10707,7 +10707,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "art_studio_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJzWP8uF9Psz4Rn6YJSCHqK_c",
@@ -11591,7 +11591,7 @@
     "category_slugs": "sports-active",
     "google_category": "Padel club",
     "rating": 4.0,
-    "review_count": 42,
+    "review_count": 46,
     "latitude": 24.8806223,
     "longitude": 67.07388209999999,
     "area": "Khokan Society Bahadur Yar Jang CHS",
@@ -11600,14 +11600,14 @@
     "price_level": null,
     "website": "http://www.smashxpk.com/",
     "phone": "+92 346 7627491",
-    "hours": "{\"Friday\":[\"7 AM–2 AM\"],\"Monday\":[\"7 AM–2 AM\"],\"Saturday\":[\"7 AM–2 AM\"],\"Sunday\":[\"7 AM–2 AM\"],\"Thursday\":[\"7 AM–2 AM\"],\"Tuesday\":[\"7 AM–2 AM\"],\"Wednesday\":[\"7 AM–2 AM\"]}",
+    "hours": "{\"Friday\":[\"7 AM–4 AM\"],\"Monday\":[\"7 AM–2 AM\"],\"Saturday\":[\"7 AM–4 AM\"],\"Sunday\":[\"7 AM–2 AM\"],\"Thursday\":[\"7 AM–2 AM\"],\"Tuesday\":[\"7 AM–2 AM\"],\"Wednesday\":[\"7 AM–2 AM\"]}",
     "photo_url": "/venues/ChIJecZ4VQA_sz4R771gGsF6LtA.jpg",
     "photos": "[]",
     "google_url": "https://www.google.com/maps/place/Smash+X+BAHADURABAD/data=!4m7!3m6!1s0x3eb33f005578c679:0xd02e7ac11a60bdef!8m2!3d24.8806223!4d67.0738821!16s%2Fg%2F11m765b3wz!19sChIJecZ4VQA_sz4R771gGsF6LtA?authuser=0&hl=en&rclk=1",
     "status": null,
     "is_open": 1,
     "source_query": "padel_dha_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJCTqna245sz4RnDTNezeRQFw",
@@ -13077,7 +13077,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "padel_tennis_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   },
   {
     "venue_id": "ChIJ2XJhVAA9sz4Ru2Pi6HzFans",
@@ -13901,7 +13901,7 @@
     "category_slugs": "entertainment",
     "google_category": "Sports club",
     "rating": 4.6,
-    "review_count": 141,
+    "review_count": 142,
     "latitude": 24.9220625,
     "longitude": 67.0835625,
     "area": "Block 1 Gulshan-e-Iqbal",
@@ -13917,6 +13917,6 @@
     "status": null,
     "is_open": 1,
     "source_query": "virtual_reality_karachi",
-    "last_verified": "2026-11-09T05:22:24+05:00"
+    "last_verified": "2026-12-10T14:15:48+05:00"
   }
 ]

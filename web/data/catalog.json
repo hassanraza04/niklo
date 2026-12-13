@@ -821,7 +821,7 @@
     "category_slugs": "culture",
     "google_category": "Art gallery",
     "rating": 4.4,
-    "review_count": 124,
+    "review_count": 125,
     "latitude": 24.7918853,
     "longitude": 67.0637893,
     "area": "D.H.A Phase 6 Bukhari Commercial Area Phase 6 Defence Housing Authority",
@@ -837,7 +837,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "art_gallery_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJd9oSbQs-sz4R7Fw1utnez60",
@@ -4691,7 +4691,7 @@
     "category_slugs": "sports-active",
     "google_category": "Sports club",
     "rating": 4.1,
-    "review_count": 45,
+    "review_count": 47,
     "latitude": 24.8139883,
     "longitude": 67.0110078,
     "area": "Block 2 Clifton",
@@ -4707,7 +4707,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "padel_club_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJ9XMjUbk9sz4RtLDE_yRqfOE",
@@ -5157,7 +5157,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "heritage_site_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJgahwogo-sz4RyPX_ynd_aDE",
@@ -5230,8 +5230,8 @@
     "subcategories": "futsal",
     "category_slugs": "sports-active",
     "google_category": "Sports bar",
-    "rating": 3.9,
-    "review_count": 16,
+    "rating": 3.8,
+    "review_count": 17,
     "latitude": 24.8565115,
     "longitude": 67.0106521,
     "area": "Saddar",
@@ -5247,7 +5247,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "football_ground_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJCYo8ZgA9sz4RwDpz_CZeJI8",
@@ -8637,7 +8637,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "football_ground_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJnboH52k7sz4RMzNrvoZkvh0",
@@ -11021,7 +11021,7 @@
     "category_slugs": "sports-active",
     "google_category": "Cricket club",
     "rating": 4.7,
-    "review_count": 44,
+    "review_count": 43,
     "latitude": 24.8724086,
     "longitude": 67.0660508,
     "area": "Darul Aman Society North North",
@@ -11037,7 +11037,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_dha_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJXWhv4Lg-sz4RQM27QKyzF4A",
@@ -11411,7 +11411,7 @@
     "category_slugs": "outdoors-adventure",
     "google_category": "Amusement park",
     "rating": 4.2,
-    "review_count": 9694,
+    "review_count": 9729,
     "latitude": 24.915664399999997,
     "longitude": 67.0990284,
     "area": "Block 10 Gulshan-e-Iqbal",
@@ -11427,7 +11427,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "boat_ride_karachi",
-    "last_verified": "2026-11-12T07:12:41+05:00"
+    "last_verified": "2026-12-13T14:05:25+05:00"
   },
   {
     "venue_id": "ChIJIaFXrY89sz4RJUkXPb7G6Y8",

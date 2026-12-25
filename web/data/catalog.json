@@ -611,7 +611,7 @@
     "category_slugs": "sports-active",
     "google_category": "Swimming pool",
     "rating": 4.1,
-    "review_count": 141,
+    "review_count": 140,
     "latitude": 24.920506099999997,
     "longitude": 67.0007249,
     "area": "Metroville Sector 4 Sindh Industrial Trading Estate",
@@ -627,7 +627,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "swimming_pool_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJJVijrUM_sz4RioywLBqHK4o",
@@ -971,7 +971,7 @@
     "category_slugs": "sports-active",
     "google_category": "Football club",
     "rating": 4.0,
-    "review_count": 360,
+    "review_count": 359,
     "latitude": 24.9010856,
     "longitude": 67.0585225,
     "area": "Qasim Abad Rafiqabad",
@@ -987,7 +987,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "football_ground_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJv9oHHRQ8sz4RbAJbFAR_qX8",
@@ -1377,7 +1377,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJx0I2qZM-sz4RoLn8JMhBqHA",
@@ -3027,7 +3027,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJBxvPewBBsz4RPqXdvbIfLfU",
@@ -4300,8 +4300,8 @@
     "subcategories": "futsal",
     "category_slugs": "sports-active",
     "google_category": "Football club",
-    "rating": 4.6,
-    "review_count": 32,
+    "rating": 4.5,
+    "review_count": 33,
     "latitude": 24.9246514,
     "longitude": 67.0961801,
     "area": "Block 6 Gulshan-e-Iqbal",
@@ -4317,7 +4317,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "futsal_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJ6aNkI785sz4RNnG6SbYNAWo",
@@ -4977,7 +4977,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "indoor_cricket_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJffhTUpo_sz4Rwslc5eImcoI",
@@ -7481,7 +7481,7 @@
     "category_slugs": "entertainment",
     "google_category": "Sports club",
     "rating": 4.4,
-    "review_count": 10,
+    "review_count": 11,
     "latitude": 24.831638299999998,
     "longitude": 67.04068649999999,
     "area": "Block 8 Clifton",
@@ -7489,7 +7489,7 @@
     "city": "Karachi",
     "price_level": null,
     "website": null,
-    "phone": null,
+    "phone": "+92 333 9424767",
     "hours": "{\"Friday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Monday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Saturday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Sunday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Thursday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Tuesday\":[\"12–7 AM\",\"4 PM–12 AM\"],\"Wednesday\":[\"12–7 AM\",\"4 PM–12 AM\"]}",
     "photo_url": "/venues/ChIJAQUFXQA9sz4RxXtGH0oYPLM.jpg",
     "photos": "[]",
@@ -7497,7 +7497,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "snooker_club_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJ_8SHnl86sz4RXmPa0OAzKlw",
@@ -8127,7 +8127,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "football_ground_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJFYYmP0VAsz4RO6Yr8w6I63A",
@@ -10047,7 +10047,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "5_a_side_football_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJxXBPmiY_sz4RYhPH7-qHyh8",
@@ -11081,7 +11081,7 @@
     "category_slugs": "outdoors-adventure",
     "google_category": "Park",
     "rating": 3.7,
-    "review_count": 4035,
+    "review_count": 4043,
     "latitude": 24.8263827,
     "longitude": 67.0238184,
     "area": "Block 5 Clifton",
@@ -11097,7 +11097,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "boating_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJ1Rv0Zsg4sz4RyHw7x8e4aLM",
@@ -11141,7 +11141,7 @@
     "category_slugs": "outdoors-adventure",
     "google_category": "Park",
     "rating": 4.0,
-    "review_count": 197,
+    "review_count": 196,
     "latitude": 24.883559899999998,
     "longitude": 67.0669312,
     "area": "Bahadurabad BMCHS Sharafabad",
@@ -11157,7 +11157,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "roller_skating_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJY_sxCag_sz4R3dkA-KfoMd4",
@@ -12250,8 +12250,8 @@
     "subcategories": "swimming,billiards",
     "category_slugs": "sports-active,entertainment",
     "google_category": "Country club",
-    "rating": 4.1,
-    "review_count": 768,
+    "rating": 4.2,
+    "review_count": 771,
     "latitude": 24.8300579,
     "longitude": 67.0651586,
     "area": "Phase 2 Ext Defence Housing Authority",
@@ -12267,7 +12267,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "swimming_club_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJTdtDblE5sz4RWLOvHtCgpdE",
@@ -12657,7 +12657,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_arena_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJA3VmfQA5sz4Rrk5nWNf2jpg",
@@ -12670,8 +12670,8 @@
     "subcategories": "padel,billiards,box-cricket,futsal",
     "category_slugs": "sports-active,entertainment",
     "google_category": "Sports complex",
-    "rating": 4.5,
-    "review_count": 256,
+    "rating": 4.4,
+    "review_count": 285,
     "latitude": 24.923398499999998,
     "longitude": 67.1150585,
     "area": "Block 16 Gulistan-e-Johar",
@@ -12687,7 +12687,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "padel_tennis_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJVY8Kma09sz4RMTUD3e7S6qE",
@@ -13841,7 +13841,7 @@
     "category_slugs": "sports-active",
     "google_category": "Playground",
     "rating": 4.1,
-    "review_count": 83,
+    "review_count": 84,
     "latitude": 24.9271311,
     "longitude": 67.03854849999999,
     "area": "North Block B Nazimabad",
@@ -13857,7 +13857,7 @@
     "status": null,
     "is_open": 1,
     "source_query": "box_cricket_north_nazimabad_karachi",
-    "last_verified": "2026-11-24T10:13:02+05:00"
+    "last_verified": "2026-12-25T06:05:24+05:00"
   },
   {
     "venue_id": "ChIJa63ysPQ-sz4RI0_8vuiu2G8",
